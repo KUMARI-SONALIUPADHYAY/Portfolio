@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonali - Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        *{
+            margin: 0;
+            padding:0;
+        }
+    body{
+        background-color: rgb(8, 8, 19);
+        color: white;
+        font-family: "Dancing Script", cursive;
+        width: 100%;
+        height: 100%;
+    }
+
+    nav{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 80px;
+       background-color: rgb(15, 15, 54);}
+
+    nav ul{
+        display: flex;
+        justify-content: center;
+    }
+
+    nav ul li{
+        list-style: none;
+        margin: 0 23px;}
+
+    nav ul li a{
+        text-decoration: none;
+        color: white;}
+     nav ul li a:hover{
+        color:rgb(153, 69, 232);
+    }
+    main hr{
+        border: 0;
+        background-color:rgb(153, 69, 232);
+        height: 1.2px;
+        margin: 40px 84px;
+       
+
+    }
+    .left{
+        font-size: 1.5rem;
+    }
+    .firstsection{
+        display: flex;
+        justify-content: space-around;
+        margin: 40px 0;
+    }
+    .firstsection > div{
+        width: 30%;
+    }
+    .leftsection{
+        font-size: 2.4rem;
+        margin: 30px 0;
+    }
+    .leftsection .btn{
+        padding: 10px;
+        background-color: rgb(0, 6, 11);
+        color: white;
+        border: 2px solid white;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.8rem;
+    }
+     .leftsection .btn a{
+        text-decoration: none;
+        color: white;
+     }
+    .leftsection .buttons{
+        padding: 23px 0px;
+    }
+    .rightsection{
+        width: 80%;
+        margin: 0 80px;
+    } 
+    .rightsection img{
+        width:470px;
+        height:470px;
+    }
+    .purple{
+        color: rgb(159, 77, 235);
+    }
+    .text-gray{
+        color: grey;
+        font-family:sans-serif;
+    }
+    #element{
+         color: rgb(159, 77, 235);
+    }
+    .secondsection{
+        max-width: 80vw;
+        margin: auto;
+        height: 480vh;
+    }
+    .secondsection h1{
+        font-size: 2.5rem;
+        margin: 2rem;
+        color: rgb(153, 69, 232);
+
+    }
+    .secondsection .box{
+        background: white;
+        width: 80vw;
+        height: 2px;
+        margin: 56px 0;
+        display: grid;
+        row-gap: 2rem;
+        column-gap: 2.2rem;
+        grid-template-rows: 500px 500px 500px 500px;
+        grid-template-columns: 500px 500px;
+    }
+    .secondsection .vertical{
+        height: 93px;
+        width: 1px;
+        background-color: white;
+        margin: 20px 20px;
+         box-shadow:  rgb(153, 69, 232) 2px 3px 2px 3px;
+    }
+     .secondsection .vertical p{
+        width: 400px;
+        font-family:sans-serif;
+        padding: 0.6rem 0.6rem;
+        color: white ;
+        box-shadow:      0 0 10px #fff,
+          0 0 15px #fff,
+          0 0 20px #ff9c00,
+          0 0 30px #ffd200;
+     }
+     .secondsection .vertical img{
+        box-shadow: 0 0 10px #fff,
+          0 0 15px #fff,
+          0 0 20px #ff9c00,
+          0 0 30px #ffd200; 
+     }
+     footer{
+        background-color:  rgb(7, 7, 31);
+        height: 193px;
+     }
+    .flex{
+        display: flex;
+        flex-direction:row;
+        padding: 23px 132px;
+        justify-content: space-evenly;
+        font-family:sans-serif;
+        font-weight: 200;
+        font-size: 15px;
+    }
+    .flex ul{
+        list-style: none;
+    }
+    .flex >div{
+        width: 223px;
+    }
+    footer .footer-text{
+        text-align: center;
+       color: gray;
+        padding: 23px 0px;
+    }
+    .footer-fourth{
+        margin: 25px;
+        width: 150px;
+    }
+    </style>
+</head>
+<body>
+<header>
+    <nav>
+        <div class="left">Sonali's Portfolio</div>
+        <div class="right">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="firstsection">
+        <div class="leftsection">
+            Hi, My name is <span class="purple">Sonali</span>
+            <div>I am a passionate </div>
+            <span id="element"></span>
+            <div class="buttons">
+                <button class="btn"><a href="https://www.linkedin.com/in/kumari-sonali-38a94a317/">Visit LinkedIn</a></button>
+                <button class="btn"><a href="https://github.com/KUMARI-SONALIUPADHYAY">Visit Github</a></button>
+            </div>
+        </div>
+
+        <div class="rightsection">
+        <img src="newimg8.png" alt="">
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="secondsection">
+        <span class="text-gray">what I have done </span>
+        <h1>Certificate Section</h1>
+        <div class="box">
+            <div class="vertical">
+                <img src="Screenshot (55).png" alt="" width="400px" height="400px">
+                <p>Introduction to Microsoft 365 Copilot.</p>
+            </div>
+            <div class="vertical">
+                 <img src="certi002.png" alt="" width="400px" height="400px">
+                <p>The Oracle Cloud Infrastructure 2025 Certified Generative AI Professional certification.</p>
+            </div>
+            <div class="vertical">
+                  <img src="certi003.png" alt="" width="400px" height="400px">
+                  <p>Certificate of Accomplishment in CSS (Basics) – HackerRank.</p>
+            </div>
+            <div class="vertical">
+                  <img src="certi004.png" alt="" width="400px" height="400px">
+                  <p>Introduction to AI Concepts.</p>
+            </div>
+            <div class="vertical"> 
+                 <img src="certi005.png" alt="" width="400px" height="400px">
+                 <p>Get started with data science in Microsoft Fabric.</p>
+            </div>
+             <div class="vertical"> 
+                 <img src="certi006.png" alt="" width="400px" height="400px">
+                 <p>Describe how Git manages source control.</p>
+            </div>
+            <div class="vertical"> 
+                 <img src="certi007.png" alt="" width="400px" height="400px">
+                 <p>Describe the business value of the Microsoft Power Platform.</p>
+            </div>
+            <div class="vertical"> 
+                 <img src="certi008.png" alt="" width="400px" height="400px">
+                 <p> Certificate of Acknowledgement for submitting my idea to the Bharatiya Antariksh Hackathon 2025.</p>
+            </div>
+            <div class="vertical"> 
+                 <img src="certi009.png" alt="" width="400px" height="400px">
+                 <p>"Fundamentals of Information Security" course from Infosys Springboard.</p>
+            </div>
+            <div class="vertical"> 
+                 <img src="certi010.png" alt="" width="400px" height="400px">
+                 <p> Microsoft Student Learn Ambassador program Certificate.</p>
+            </div>
+        </div>
+    </section>
+</main>
+<hr>
+<footer>
+    <div class="flex">
+        <div class="footer-first">
+            <h3>Sonali's Developer Portfolio </h3>
+        </div>
+        <div class="footer-second">
+            <ul>
+                <li>LinkedIn</li>
+                <li>Github</li>
+                <li>Gmail Id</li>
+                <li>Contact no</li>
+            </ul>
+    </div>
+        <div class="footer-third">
+              <ul>
+                <li>kumari-sonali-38a94a317</li>
+                <li>kumari-sonali-upadhyay</li>
+                <li>upadhyaysonali2005@gmail.com</li>
+                <li>7987391797</li>
+            </ul>
+    </div>
+        <div class="footer-fourth">
+         <span><p> <i class="fa fa-map-marker" style="font-size:24px"></i> Address - 7/3 Ispat Nagar, Risali, Bhilai, Chhattisgarh  </p></span>
+    </div>
+        </div>
+
+    <div class="footer-text">
+        Copyright &#169; sonalisportfolio.com | All rights reserved
+    </div>
+</footer>
+<hr>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+     <script>
+    var typed = new Typed('#element', {
+      strings: ['Frontend Developer', 'Web Designer','Video Editer'],
+      typeSpeed: 50,
+    });
+  </script>
+</body>
+</html>
